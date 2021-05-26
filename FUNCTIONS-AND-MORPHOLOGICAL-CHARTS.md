@@ -18,8 +18,11 @@ Table 1: List of all identified functions
 ***SUBSYSTEM IDENTIFIED***
 
 1)Item Handling
+
 2)Matching with Shapes
+
 3)Item Sorting
+
 4)Process completion Indication
 
 ###****Establishing Means –Morphological Chart****
