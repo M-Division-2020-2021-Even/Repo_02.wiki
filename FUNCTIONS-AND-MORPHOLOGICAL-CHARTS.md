@@ -22,8 +22,10 @@ Table 1: List of all identified functions
 4)Process completion Indication
 
 ###****Establishing Means –Morphological Chart****
+
+
 |SL.NO|SUBFUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
-|-----|---------|
+|-----|---------|--------|------|------|------|
 |1|Move the items|conveyor belt|Vertical movement|roller conveyor|Pistons|
 |2|Place the item|Hand|Mechanical arm|Gripper belt|----|
 |3|Sensing the item|IR sensor|Photosensor|Proximity|sensorLDR|Sensors
