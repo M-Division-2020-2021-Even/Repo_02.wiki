@@ -11,11 +11,12 @@ Table 1: List of all identified functions
 |8|Process completion|
 |9|Rotation of collecting box|
 
-###***FUNCTION TREE***
+***FUNCTION TREE***
 
 
 
-###***SUBSYSTEM IDENTIFIED***
+***SUBSYSTEM IDENTIFIED***
+
 1)Item Handling
 2)Matching with Shapes
 3)Item Sorting
