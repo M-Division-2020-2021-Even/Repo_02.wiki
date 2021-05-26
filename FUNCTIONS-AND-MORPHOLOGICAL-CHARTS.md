@@ -11,11 +11,11 @@ Table 1: List of all identified functions
 |8|Process completion|
 |9|Rotation of collecting box|
 
-***FUNCTION TREE***
+## ***FUNCTION TREE***
 
 
 
-***SUBSYSTEM IDENTIFIED***
+## ***SUBSYSTEM IDENTIFIED***
 
 1)Item Handling
 
@@ -25,7 +25,7 @@ Table 1: List of all identified functions
 
 4)Process completion Indication
 
-###****Establishing Means –Morphological Chart****
+## ****Establishing Means –Morphological Chart****
 
 
 |SL.NO|SUBFUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
