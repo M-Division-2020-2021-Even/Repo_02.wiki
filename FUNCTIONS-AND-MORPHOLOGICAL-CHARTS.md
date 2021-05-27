@@ -30,7 +30,7 @@ Table 1: List of all identified functions
 
 |SL.NO|SUBFUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |-----|---------|--------|------|------|------|
-|1|Move the items|conveyor belt|Vertical movement|roller conveyor|Pistons|
+|1|Move the items|conveyor belt ![Conveyor Belt](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.ultimationinc.com%2Freplacement-parts%2Fbuy-belt-conveyors%2Fconveyor-belt-for-sale%2F&psig=AOvVaw2p2KTdFAlLNCE7_fRoUh_D&ust=1622187537042000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCJCMzbGt6fACFQAAAAAdAAAAABAT)|Vertical movement|roller conveyor|Pistons|
 |2|Place the item|Hand|Mechanical arm|Gripper belt|----|
 |3|Sensing the item|IR sensor|Photosensor|Proximity|sensorLDR|Sensors
 |4|Compare using|Audino|Rasberry pie|----|----|
