@@ -1,3 +1,43 @@
+# Introduction 
+## What is sorting?
+:- Sorting is any process of arranging items systematically, and has two common, yet distinct meanings: ordering: arranging items in a sequence ordered by some criterion; categorizing: grouping items with similar properties.
+
+## Types of item sorting:
+* Based on height
+* Based on weight
+* Based on shape
+* Based on size
+* Based on color
+* Based on material
+
+### Items that can be sorted by the above mentioned types:
+
+1. Tablets
+1. Candies
+1. Geometrical shapes
+1. Vegetables
+1. Boxes
+1. Bottles
+1. Ear rings
+1. Photo frames
+1. Spectacle's frame
+1. Metal or Non metal
+
+# Types of item sorting:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 |SL.No|Components or Parts Used|Mechanism or Principle Identified|Links|Reference|
 |-----|------------------------|---------------------------------|-----|---------|
 
