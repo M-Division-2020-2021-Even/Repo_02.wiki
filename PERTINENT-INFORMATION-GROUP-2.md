@@ -2,6 +2,8 @@
 ## What is sorting?
 :- Sorting is any process of arranging items systematically, and has two common, yet distinct meanings: ordering: arranging items in a sequence ordered by some criterion; categorizing: grouping items with similar properties.
 
+Sorting is the ability to identify similarities and difference among a set of objects, and to group and name them accordingly. This kind of organization is prominent in an assortment of disciplines, including math, science. Sorting is systematic. It’s ordering. It’s comparing and contrasting. Sorting is matching, and it’s also the very most basic form of algebra.
+
 ## Types of item sorting:
 * Based on height
 * Based on weight
