@@ -26,7 +26,17 @@ Sorting is the ability to identify similarities and difference among a set of ob
 1. Metal or Non metal
 
 # DIY on Sorting:
-[coin sorting](https://www.youtube.com/watch?v=8eXM93Wyrro)
+###  Based on size:
+* Coin sorting: https://www.youtube.com/watch?v=8eXM93Wyrro
+* Onion sorting: https://www.youtube.com/watch?v=sM2UrWgOam0
+###  Based on height:
+* Screw Sorting: https://www.youtube.com/watch?v=YA69V4txt-M
+* Small Wooden box Sorting: https://www.youtube.com/watch?v=-SVn6lxjBEo
+* Box Sorting: https://www.youtube.com/watch?v=JbYlr3fvdLM
+### Based on color:
+* gems(Chocolate) Sorting: https://www.youtube.com/watch?v=g3i51hdfLaw
+### Based on shape:
+* Geometrical shapes: https://www.youtube.com/watch?v=F_4-iwNcRfU
 
 
 
