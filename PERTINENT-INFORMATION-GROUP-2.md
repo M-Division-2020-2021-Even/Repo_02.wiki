@@ -25,7 +25,8 @@ Sorting is the ability to identify similarities and difference among a set of ob
 1. Spectacle's frame
 1. Metal or Non metal
 
-# Types of item sorting:
+# DIY on Sorting:
+[coin sorting](https://www.youtube.com/watch?v=8eXM93Wyrro)
 
 
 
