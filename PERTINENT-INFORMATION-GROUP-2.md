@@ -104,3 +104,17 @@ https://www.elprocus.com/passive-infrared-pir-sensor-with-applications/
 https://www.pololu.com/product/2191
 
 https://www.circuito.io/blog/arduino-code/
+
+https://www.youtube.com/watch?v=8eXM93Wyrro
+
+https://www.youtube.com/watch?v=sM2UrWgOam0
+
+https://www.youtube.com/watch?v=-SVn6lxjBEo
+
+https://www.youtube.com/watch?v=YA69V4txt-M
+
+https://www.youtube.com/watch?v=JbYlr3fvdLM
+
+https://www.youtube.com/watch?v=g3i51hdfLaw
+
+https://www.youtube.com/watch?v=F_4-iwNcRfU
