@@ -59,3 +59,8 @@ Sorting is the ability to identify similarities and difference among a set of ob
 |1|Passive Infrared Sensor(PIR)|Semiconductor device|Passive infrared (PIR) sensors use a pair of pyroelectric sensors to detect heat energy in the surrounding environment. These two sensors sit beside each other, and when the signal differential between the two sensors changes the sensor will engage.|https://www.arrow.com/en/research-and-events/articles/understanding-active-and-passive-infrared-sensors|
 |2|Stepper Driver|Motor driven parts|Interface between the motors and the control circuits|https://www.motioncontroltips.com/faq https://www.orientalmotor.com/stepper|Author-V.K Mehta and Rohit Mehta  Book-Basic Electrical Engineering|
 |4|Arduino| N-A|Arduino boards are able to read inputs - light on a sensor, a finger on a button, or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something online|https://www.arduino.cc/en/guide/introd|Notes by Dr.Vishwanath P.Baligar and Professor Rakesh Tapaskar| 
+
+
+
+# PIR Sensor
+![PIR sensor](https://cdn-learn.adafruit.com/guides/cropped_images/000/000/030/medium640/proximity_pirsensor.jpg?1520539813)
