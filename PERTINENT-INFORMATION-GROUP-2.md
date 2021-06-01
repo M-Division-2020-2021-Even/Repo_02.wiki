@@ -64,10 +64,14 @@ Sorting is the ability to identify similarities and difference among a set of ob
 
 
 # PIR Sensor
+The PIR sensor itself has two slots in it, each slot is made of a special material that is sensitive to IR. The lens used here is not really doing much and so we see that the two slots can 'see' out past some distance (basically the sensitivity of the sensor). When the sensor is idle, both slots detect the same amount of IR, the ambient amount radiated from the room or walls or outdoors. When a warm body like a human or animal passes by, it first intercepts one half of the PIR sensor, which causes a positive differential change between the two halves. When the warm body leaves the sensing area, the reverse happens, whereby the sensor generates a negative differential change. These change pulses are what is detected.
+
 ![PIR sensor](https://cdn-learn.adafruit.com/guides/cropped_images/000/000/030/medium640/proximity_pirsensor.jpg?1520539813)
 
 
 # Arduino UNO
+Arduino/Genuino Uno is a microcontroller board based on the ATmega328P (datasheet). It has 14 digital input/output pins (of which 6 can be used as PWM outputs), 6 analog inputs, a 16 MHz quartz crystal, a USB connection, a power jack, an ICSP header and a reset button. It contains everything needed to support the microcontroller; simply connect it to a computer with a USB cable or power it with a AC-to-DC adapter or battery to get started.
+Arduino code is written in C++ with an addition of special methods and functions.The Arduino Integrated Development Environment (IDE) is the main text editing program used for Arduino programming.
 ![Arduino uno](https://image.made-in-china.com/2f0j00ylEfKvtsgpku/Arduino-Uno-R3-Development-Board-Microcontroller-for-DIY-Project.jpg)
 
 
@@ -88,5 +92,15 @@ Servos are known to always be frequent and work at the same pace. So, if a heavy
 
 ## References:-
 https://www.circuito.io/blog/breadboards/
+
 https://www.watelectrical.com/servo-motor-types-and-working-principle/
+
 https://www.fujielectric.com/products/column/servo/servo_01.html
+
+https://learn.adafruit.com/pir-passive-infrared-proximity-motion-sensor/how-pirs-work
+
+https://www.elprocus.com/passive-infrared-pir-sensor-with-applications/
+
+https://www.pololu.com/product/2191
+
+https://www.circuito.io/blog/arduino-code/
