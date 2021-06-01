@@ -37,18 +37,18 @@ Sorting is the ability to identify similarities and difference among a set of ob
 * gems(Chocolate) Sorting: https://www.youtube.com/watch?v=g3i51hdfLaw
 ### Based on shape:
 * Geometrical shapes: https://www.youtube.com/watch?v=F_4-iwNcRfU
+# In use sorting machines:
+### A High-Speed/High-Precision Sorting Machine to Recycle Plastic:
+   -- https://www.youtube.com/watch?v=hZ0aINfaOtU --
+### STEINERT Mixed plastics sorting:
+   -- https://www.youtube.com/watch?v=zIPGUv35A5E --
+* Thanks to innovative sensor sorting technologies, separating plastics from waste is more profitable than ever before with Steinert. Depending on the quality of the original product, the sales proceeds per ton can be economically and environmentally rewarding. Over 200,000 tonnes of plastics were recycled in 2010--11 in Australia alone with a majority of this reprocessed, to continue to be used locally to manufacture new products - mainly durable (non-packaging) products. The shift in trends from hand sorting to the high speed mechanical sorting allows Steinert to show case it's technology and solutions eg. the NEW Unisort Flake and PR sorting systems.
 
-
-
-
-
-
-
-
-
-
-
-
+### Waste sorting plant MBT plant＋Composting, the best waste recycling system (Peaks-eco):
+  --https://www.youtube.com/watch?v=DpHBbbRBLyo --
+* Based on the Europe recycling technology, we manage waste recycling factory and waste to energy plant. We offer different techniques and waste solution systems to separate material. Thanks to our innovative technology we can also effect the removal of coarse parts. The screening devices are integrated in the transport path to have a filtering on the actual shortest path.
+Our waste sorting plant and waste to energy (incineration plant) are available with different sizes of opening to allow the sieving of any type of recyclable material, or residual, and its conveyance by the belt conveyor for further processing.
+Great efficiency and performance, very low fuel consumption are the main features of our waste sorting equipment. Looking forward to your purchase waste treatments.
 
 
 |SL.No|Components or Parts Used|Mechanism or Principle Identified|Links|Reference|
