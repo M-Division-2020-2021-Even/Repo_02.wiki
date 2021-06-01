@@ -58,6 +58,7 @@ Sorting is the ability to identify similarities and difference among a set of ob
 |-----|----------|----------|---------------------------------|-----|------------|
 |1|Passive Infrared Sensor(PIR)|Semiconductor device|Passive infrared (PIR) sensors use a pair of pyroelectric sensors to detect heat energy in the surrounding environment. These two sensors sit beside each other, and when the signal differential between the two sensors changes the sensor will engage.|https://www.arrow.com/en/research-and-events/articles/understanding-active-and-passive-infrared-sensors|
 |2|Stepper Driver|Motor driven parts|Interface between the motors and the control circuits|https://www.motioncontroltips.com/faq https://www.orientalmotor.com/stepper|Author-V.K Mehta and Rohit Mehta  Book-Basic Electrical Engineering|
+|3|BreadBoard|N-A|A breadboard is a solderless device for temporary prototype with electronics and test circuit designs. Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate.|http://wiring.org.co/learning/tutorials/breadboard/|
 |4|Arduino UNO| N-A|Arduino boards are able to read inputs - light on a sensor, a finger on a button, or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something online|https://www.arduino.cc/en/guide/introd|Notes by Dr.Vishwanath P.Baligar and Professor Rakesh Tapaskar| 
 
 
@@ -70,5 +71,22 @@ Sorting is the ability to identify similarities and difference among a set of ob
 ![Arduino uno](https://image.made-in-china.com/2f0j00ylEfKvtsgpku/Arduino-Uno-R3-Development-Board-Microcontroller-for-DIY-Project.jpg)
 
 
+# Breadboard
+A breadboard is a rectangular board with many mounting holes. They are used for creating electrical connections between electronic components and single board computers or microcontrollers﻿ such as Arduino and Raspberry Pi. The connections aren’t permanent and they can be removed and placed again. In fact, you can even replace components to customize your project or work on a completely different one, using the same breadboard.
+The vertical columns of the breadboard are called terminals, while the horizontal long rows are called power rails because they are mostly used to connect the power supply to the breadboard. The positive rails are indicated by red lines, while the negative rails are indicated by black ones.
+Breadboards are used to help you connect components to complete your basic circuit. The reason it's called breadboard dates back to when electronics components were much bigger and people would actually use wooden breadboards (boards used to cut bread) to connect electronic circuits. Fortunately, things have changed since then and only the name has been retained.
+
+![Breadboard](https://thumbnail.imgbin.com/25/10/15/imgbin-breadboard-electronic-circuit-electronics-power-converters-prototype-dough-board-N2g1fUXAY5DF49cvJUu6MrAxh_t.jpg)
+
+
 # Servo Motor
+Servo motors or “servos”, as they are known, are electronic devices and rotary or linear actuators that rotate and push parts of a machine with precision. Servos are mainly used on angular or linear position and for specific velocity, and acceleration.Servo motors are utilized by items that are used every day. Home electronic devices like DVD and Blu-ray Disc players use servos to extract and retract disc trays.
+Servos are known to always be frequent and work at the same pace. So, if a heavy load is placed on the motor, the driver will increase the current to the motor coil as it rotates the motor. This basically means that servo motors are expected to always be mechanically on point. And because of its precision, it allows companies to operate it at a high-speed pace.
+
 ![Servo Motor](https://www.electronicwings.com/public/images/user_images/images/NodeMCU/NodeMCU%20Interfaces/NodeMCU%20Servo%20Motor/servo.jpg)
+
+
+## References:-
+https://www.circuito.io/blog/breadboards/
+https://www.watelectrical.com/servo-motor-types-and-working-principle/
+https://www.fujielectric.com/products/column/servo/servo_01.html
