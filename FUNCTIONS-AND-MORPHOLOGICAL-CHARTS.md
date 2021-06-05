@@ -19,11 +19,10 @@ Table 1: List of all identified functions
 
 1)Item Handling
 
-2)Matching with Shapes
+2)Item sorting
 
-3)Item Sorting
+3)Indication
 
-4)Process completion Indication
 
 ## ****Establishing Means –Morphological Chart****
 
