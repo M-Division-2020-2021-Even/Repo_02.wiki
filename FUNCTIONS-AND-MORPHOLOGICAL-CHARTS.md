@@ -16,12 +16,12 @@ Table 1: List of all identified functions
 
 
 ## ***SUBSYSTEM IDENTIFIED***
+Item Handling|Item Sorting|Indication|
+Place the bottle|Sensing the bottle|Process the complition|
+Move the bottle|Move the sorted bottle|Machine on/off|
+               |Place the sorted bottle|Sound/light|
 
-1)Item Handling
 
-2)Item sorting
-
-3)Indication
 
 
 ## ****Establishing Means –Morphological Chart****
